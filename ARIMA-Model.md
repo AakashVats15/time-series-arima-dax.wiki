@@ -116,8 +116,10 @@ Pages 2 and 3 explore these domains in detail.
 
 ---
 
-# **➡️ Next Pages**
+# **➡️ Related Pages**
 
-### 👉 [[Page 2 — Why ARIMA is Needed in Finance](https://copilot.microsoft.com/chats/1thVU8GQwfUnVVmHMiH7t#)](#)  
-### 👉 [[Page 3 — Why ARIMA is Needed in Communications](https://copilot.microsoft.com/chats/1thVU8GQwfUnVVmHMiH7t#)](#)
+### 👉 [[Page 2 — ARIMA in Finance] 
+### 👉 [[Page 3 — ARIMA in Communication]
+### 👉 [[Page 4 — ARIMA Limitations]
+
 
